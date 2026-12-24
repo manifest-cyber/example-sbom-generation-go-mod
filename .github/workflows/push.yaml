@@ -29,7 +29,6 @@ jobs:
         with:
           apiKey: ${{ secrets.MANIFEST_API_KEY }}
           bomFilePath: "./bom.json"
-          sbom-version: ""
-          sbom-name: testing-go-mod-name
+          sbomVersion: ""
+          sbomName: testing-go-mod-name
           sbom-output: cyclonedx-json
- 
